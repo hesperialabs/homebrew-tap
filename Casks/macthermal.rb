@@ -1,6 +1,6 @@
 cask "macthermal" do
-  version "0.5.2"
-  sha256 "bbcc20e89217e703d92db2c81918d5df171641e67b77bc33abce41961deb4d68"
+  version "0.5.3"
+  sha256 "935c96d1886bf9bc8819b5ebc1e9bcc13891e08615e06716915d8fd8a82de1db"
 
   url "https://github.com/guillerDev/macthermal/releases/download/v#{version}/macthermal-app-v#{version}.zip"
   name "macthermal"
