@@ -16,17 +16,19 @@ brew tap hesperialabs/tap
 
 ### MacThermal (CLI)
 
-A command-line macOS temperature and fan-speed analyzer that reads SMC keys directly via IOKit.
+Read temperatures and fan speeds from the terminal on macOS 13 or later.
+The [formula](Formula/macthermal.rb) installs a universal executable for Apple
+silicon and Intel. It does not need a compiler or access to the development repository.
 
-- **Source Code:** [hesperialabs/macthermal](https://github.com/hesperialabs/macthermal)
-- **Installation:**
-  ```sh
-  # Direct install
-  brew install hesperialabs/tap/macthermal
+```sh
+brew install --formula hesperialabs/tap/macthermal
+macthermal --help
+brew update && brew upgrade --formula hesperialabs/tap/macthermal
+```
 
-  # Or after tapping:
-  brew install macthermal
-  ```
+Use `macthermal` for an overview, `macthermal --all` for individual sensors
+or `macthermal --watch 2 --json` to stream readings. The stable formula
+replaces the previous source build. The `--HEAD` option is no longer available.
 
 ---
 
@@ -79,14 +81,27 @@ A live macOS power-consumption visualizer app (no root or helper tool required b
 
 ### MacThermal (App)
 
-A menu-bar macOS temperature and fan-speed monitor application.
+Monitor temperatures, fan speeds and thermal pressure in the menu bar.
+Open the dashboard for history, comparisons and recordings. The
+[cask](Casks/macthermal.rb) supports macOS 13 or later on Apple silicon and Intel.
 
-- **Source Code:** [hesperialabs/macthermal](https://github.com/hesperialabs/macthermal)
-- **Installation:**
-  ```sh
-  # Direct install
-  brew install --cask hesperialabs/tap/macthermal
+```sh
+brew install --cask hesperialabs/tap/macthermal
+```
 
-  # Or after tapping:
-  brew install --cask macthermal
-  ```
+Finish any recording and quit MacThermal before updating.
+
+```sh
+brew update && brew upgrade --cask hesperialabs/tap/macthermal
+```
+
+The CLI and app can be installed independently or together. Existing users of
+`hesperialabs/tap` can keep their installations. Review the selected recipe
+if Homebrew asks about trust.
+
+[MacThermal releases](https://github.com/hesperialabs/homebrew-tap/releases?q=macthermal-v)
+include the app ZIP, CLI archive, MIT notice and SHA-256 checksums.
+The binaries are ad hoc signed and have not been notarized by Apple.
+Verify downloads and review [Apple’s guidance](https://support.apple.com/guide/mac-help/mh40616/mac)
+if macOS asks for confirmation. Report issues in this tap without attaching
+private recordings, process names or device identifiers.

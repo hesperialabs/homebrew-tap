@@ -1,16 +1,22 @@
 class Macthermal < Formula
-  desc "macOS temperature & fan-speed analyzer (reads the SMC via IOKit)"
-  homepage "https://github.com/hesperialabs/macthermal"
-  url "https://github.com/hesperialabs/macthermal/archive/refs/tags/v0.6.2.tar.gz"
-  sha256 "2357f2563fe6a82dd4b4384f6f8fe5a79c3b1419b643285cc8342317c87b69d9"
+  desc "Read Mac temperatures and fan speeds from the terminal"
+  homepage "https://github.com/hesperialabs/homebrew-tap#macthermal-cli"
+  url "https://github.com/hesperialabs/homebrew-tap/releases/download/macthermal-v0.6.2/macthermal-cli-v0.6.2.tar.gz"
+  version "0.6.2"
+  sha256 "df2655a8de9608b60f639a33aaef475dbaa9515aa3a6d3a2baf744adeb7b9451"
   license "MIT"
-  head "https://github.com/hesperialabs/macthermal.git", branch: "main"
 
-  depends_on :macos
+  livecheck do
+    url "https://github.com/hesperialabs/homebrew-tap.git"
+    regex(/^macthermal-v(\d+\.\d+\.\d+)$/i)
+    strategy :git
+  end
+
+  depends_on macos: :ventura
 
   def install
-    system "make", "build"
     bin.install "macthermal"
+    prefix.install "LICENSE"
   end
 
   test do
