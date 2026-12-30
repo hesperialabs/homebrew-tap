@@ -1,13 +1,13 @@
 # homebrew-tap
 
-Homebrew tap for [@guillerDev](https://github.com/guillerDev)'s macOS tools.
+Homebrew tap for MacThermal and MacPower, two macOS tools.
 
 ## How to Add the Tap
 
 To tap this repository to your Homebrew installation:
 
 ```sh
-brew tap guillerDev/tap
+brew tap hesperialabs/tap
 ```
 
 ---
@@ -18,11 +18,11 @@ brew tap guillerDev/tap
 
 A command-line macOS temperature and fan-speed analyzer that reads SMC keys directly via IOKit.
 
-- **Source Code:** [guillerDev/macthermal](https://github.com/guillerDev/macthermal)
+- **Source Code:** [hesperialabs/macthermal](https://github.com/hesperialabs/macthermal)
 - **Installation:**
   ```sh
   # Direct install
-  brew install guillerDev/tap/macthermal
+  brew install hesperialabs/tap/macthermal
 
   # Or after tapping:
   brew install macthermal
@@ -42,7 +42,7 @@ A live macOS power-consumption visualizer app (no root or helper tool required b
 - **Installation:**
   ```sh
   # Direct install
-  brew install --cask guillerDev/tap/macpower
+  brew install --cask hesperialabs/tap/macpower
 
   # Or after tapping:
   brew install --cask macpower
@@ -52,11 +52,11 @@ A live macOS power-consumption visualizer app (no root or helper tool required b
 
 A menu-bar macOS temperature and fan-speed monitor application.
 
-- **Source Code:** [guillerDev/macthermal](https://github.com/guillerDev/macthermal)
+- **Source Code:** [hesperialabs/macthermal](https://github.com/hesperialabs/macthermal)
 - **Installation:**
   ```sh
   # Direct install
-  brew install --cask guillerDev/tap/macthermal
+  brew install --cask hesperialabs/tap/macthermal
 
   # Or after tapping:
   brew install --cask macthermal
