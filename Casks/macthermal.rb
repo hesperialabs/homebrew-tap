@@ -1,6 +1,6 @@
 cask "macthermal" do
-  version "0.5.3"
-  sha256 "935c96d1886bf9bc8819b5ebc1e9bcc13891e08615e06716915d8fd8a82de1db"
+  version "0.6.0"
+  sha256 "865079b971750ddd95ab20fab7dee6b3114267cb4bfde63fec6bd35f752bd655"
 
   url "https://github.com/guillerDev/macthermal/releases/download/v#{version}/macthermal-app-v#{version}.zip"
   name "macthermal"
@@ -9,13 +9,7 @@ cask "macthermal" do
 
   depends_on macos: :ventura   # minimum macOS 13 (matches Info.plist LSMinimumSystemVersion)
 
-  app "macthermal.app"
+  app "MacThermal.app"
 
-  caveats <<~EOS
-    macthermal.app is ad-hoc signed (not notarized), so Gatekeeper blocks the
-    first launch. To approve it once, either right-click the app in Finder and
-    choose Open, or run:
-
-      xattr -dr com.apple.quarantine "/Applications/macthermal.app"
-  EOS
+  caveats "MacThermal.app is ad-hoc signed and has not been notarized by Apple."
 end
