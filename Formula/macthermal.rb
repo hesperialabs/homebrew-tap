@@ -1,9 +1,9 @@
 class Macthermal < Formula
   desc "Read Mac temperatures and fan speeds from the terminal"
   homepage "https://github.com/hesperialabs/homebrew-tap#macthermal-cli"
-  url "https://github.com/hesperialabs/homebrew-tap/releases/download/macthermal-v0.6.2/macthermal-cli-v0.6.2.tar.gz"
-  version "0.6.2"
-  sha256 "df2655a8de9608b60f639a33aaef475dbaa9515aa3a6d3a2baf744adeb7b9451"
+  url "https://github.com/hesperialabs/homebrew-tap/releases/download/macthermal-v0.6.3/macthermal-cli-v0.6.3.tar.gz"
+  version "0.6.3"
+  sha256 "9de8ee1ff08b5c0c79b52c7bde39bbecb77845a808858191643a65bd56953596"
   license "MIT"
 
   livecheck do
