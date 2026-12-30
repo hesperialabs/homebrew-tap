@@ -1,8 +1,8 @@
 class Macthermal < Formula
   desc "macOS temperature & fan-speed analyzer (reads the SMC via IOKit)"
   homepage "https://github.com/hesperialabs/macthermal"
-  url "https://github.com/hesperialabs/macthermal/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "de40995278db649a07f0d9045bcc8777b1a9915bb5d8d846076a1023acb23914"
+  url "https://github.com/hesperialabs/macthermal/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "f72fde5011b081a54391bedf77e9825038cb808f2e5ac104132d728f5c937aee"
   license "MIT"
   head "https://github.com/hesperialabs/macthermal.git", branch: "main"
 

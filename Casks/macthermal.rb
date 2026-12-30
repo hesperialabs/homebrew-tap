@@ -1,6 +1,6 @@
 cask "macthermal" do
-  version "0.6.0"
-  sha256 "865079b971750ddd95ab20fab7dee6b3114267cb4bfde63fec6bd35f752bd655"
+  version "0.6.1"
+  sha256 "4afc122fc3df6aef8460b5a6a04488fbfc4997f170c9082ea73bbf75fd18e229"
 
   url "https://github.com/hesperialabs/macthermal/releases/download/v#{version}/macthermal-app-v#{version}.zip"
   name "macthermal"
