@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew tap for MacThermal, MacPower and Keepalive.
+Homebrew tap for MacThermal, MacPower, Keepalive and Vaelik.
 
 ## How to Add the Tap
 
@@ -105,3 +105,25 @@ The binaries are ad hoc signed and have not been notarized by Apple.
 Verify downloads and review [Apple’s guidance](https://support.apple.com/guide/mac-help/mh40616/mac)
 if macOS asks for confirmation. Report issues in this tap without attaching
 private recordings, process names or device identifiers.
+
+### Vaelik
+
+SSH client with SFTP, tunnels and persistent terminals. It works locally and
+without an account. The [cask](Casks/vaelik.rb) supports macOS 13 or later on
+Apple silicon and Intel.
+
+```sh
+brew install --cask hesperialabs/tap/vaelik
+brew update && brew upgrade --cask hesperialabs/tap/vaelik
+```
+
+**Moving from OpenWard?** Vaelik is its new name and installs next to it, with
+its own data. Before you open Vaelik for the first time, follow
+[how to move yours](https://github.com/hesperialabs/vaelik/blob/main/docs/notas/v0.5.md#pasa-tus-datos)
+(in Spanish). OpenWard and its data stay as they are.
+
+[Vaelik releases](https://github.com/hesperialabs/homebrew-tap/releases?q=vaelik-v)
+include the disk image and its SHA-256. It is ad hoc signed and has not been
+notarized by Apple: the first time you open each version, macOS asks for
+confirmation in System Settings → Privacy & Security. Windows and Linux packages
+are in [Vaelik's own releases](https://github.com/hesperialabs/vaelik/releases).
